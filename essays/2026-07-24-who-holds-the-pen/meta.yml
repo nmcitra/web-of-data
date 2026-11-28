@@ -9,6 +9,8 @@ date_canonical: 2026-09-17
 platforms:
   - name: kinetic-trust-protocol.net
     url: https://kinetic-trust-protocol.net/writing/who-holds-the-pen
+  - name: medium
+    url: "https://chrisperkins505.medium.com/who-holds-the-pen-5a5c1f86d8b8"
 
 cover:
   file: images/cover.jpg
