@@ -10,7 +10,8 @@ The archive keeps two kinds of time: a **release cadence** for the archive as a 
 
 | Release | Date | Focus |
 |---|---|---|
-| next | 2026-11-04 | Back-catalogue by hand (oldest obligations first) |
+| `2026-11-04` | 2026-11-04 | First release: the archive as it stood on the anniversary (commit aea004b; tag applied 2026-11-27). Back catalogue by hand, oldest obligations first. The Loom, published that day, was captured 2026-11-07 and joins the next release. |
+| next | 2027-11-04 | Everything captured since the first release |
 
 Between releases the repository still moves — git history carries every change with its date. The November tag is the citable, frozen state.
 
