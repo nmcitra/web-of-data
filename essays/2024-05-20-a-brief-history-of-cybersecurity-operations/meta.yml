@@ -14,5 +14,35 @@ platforms:
 
 cover:
   file: images/cover.png
+  alt: "Title slide: A brief history of cybersecurity operations, and some predictions. The decades from the 1960s to the 2020s in outlined lettering, then Future."
+  credit: Infographic by the author.
+
+figures:
+  - file: images/figure-01.png
+    credit: Infographic by the author.
+  - file: images/figure-02.png
+    credit: Infographic by the author.
+  - file: images/figure-03.png
+    credit: Infographic by the author.
+  - file: images/figure-04.png
+    credit: Infographic by the author.
+  - file: images/figure-05.png
+    credit: Infographic by the author.
+  - file: images/figure-06.png
+    credit: Infographic by the author.
+  - file: images/figure-07.png
+    credit: Infographic by the author.
+  - file: images/figure-08.png
+    credit: Infographic by the author.
+  - file: images/figure-09.png
+    credit: Infographic by the author.
+
+notes: >
+  The essay is ten infographic slides with no body text: a title slide,
+  one slide per decade from the 1960s to the 2020s, a Future slide of
+  predictions for 2025 to 2029, and a closing slide of quotations. Slides
+  archived from the published post on 2026-11-27 at original resolution
+  (2550 x 3709), metadata stripped. The cover is the first slide. The
+  slides' text is not transcribed here.
 
 license: CC-BY-4.0
