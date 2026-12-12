@@ -1,9 +1,10 @@
 # Index
 
-Newest first. 143 essays placed; the catalogue in `articles.ts` is the target set.
+Newest first. 144 essays placed; the catalogue in `articles.ts` is the target set.
 
 | date | essay | first published |
 |---|---|---|
+| 2026-12-11 | [The Self Has Two Clocks](essays/2026-12-11-the-self-has-two-clocks/) — *On rupture, repair, and the two speeds of a self* | [Medium](https://chrisperkins505.medium.com/the-self-has-two-clocks-4fbf3fe853ee?source=friends_link&sk=f96ce77e1b85805a11e20b21be31dc03) |
 | 2026-11-23 | [A Badge Is Not a Warrant](essays/2026-11-23-a-badge-is-not-a-warrant/) — *On the history an action carries across a border* | [Medium](https://chrisperkins505.medium.com/a-badge-is-not-a-warrant-7307eb69bd90) |
 | 2026-11-16 | [The Day Got Infinitely Long](essays/2026-11-16-the-day-got-infinitely-long/) — *On machine speed, run backward* | [Medium](https://chrisperkins505.medium.com/the-day-got-infinitely-long-8d468a456997?source=friends_link&sk=54751ea8ffef9473470de8f9fa7e86f3) |
 | 2026-11-11 | [The Borrowed Light](essays/2026-11-11-the-borrowed-light/) — *On the five things the Enlightenment saw by borrowed light* | [Medium](https://chrisperkins505.medium.com/the-borrowed-light-e00563236d9f?source=friends_link&sk=ac68af6bb4f9b27302a315297261e5d3) |
