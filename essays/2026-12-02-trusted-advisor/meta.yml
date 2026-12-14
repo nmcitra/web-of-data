@@ -1,0 +1,49 @@
+title: Trusted Advisor
+subtitle: On the FBI's Countershift, and where it stops too soon
+author: Chris Perkins
+orcid: 0009-0003-5479-4248
+series: Digital Gravity
+
+date_published: 2026-12-02
+date_canonical: 2026-12-14
+
+platforms:
+  - name: linkedin
+    url: https://www.linkedin.com/pulse/trusted-advisor-chris-perkins-iienc
+
+cover:
+  file: images/cover.jpg
+  caption: "Back yard fire response system."
+  credit: Photo by Chris Perkins, his back yard; the file is dated 2024-03-08.
+  description: A garden hose with a spray nozzle laid across a weathered wooden bench on a concrete patio, a wet patch on the concrete below it and a hose reel to the left.
+
+figures:
+  - file: images/figure-01.png
+    caption: "The ODAM ecosystem: the end-state map of how an outcome, its evidence and the authority to act connect."
+    credit: ODAM ecosystem diagram (odam.community/reference/ecosystem); master 2500 × 2500.
+
+tags: [Agentic AI, Authorization, Incident Response, Security Operations, Kinetic Trust Protocol]
+
+sources:
+  - FBI, "Countershift: Deny the Advantage" (fbi.gov/investigate/cyber/countershift), read live 2026-12-01; builds on Operation Winter SHIELD; six shifts, each paired with a countershift
+  - FBI, Countershift launch video (fbi.gov video repository), read live 2026-12-01; "under 3 hours" from targeting to privileged access in some cases; "deciding in advance which protections can take effect automatically and who can authorize a response that could interrupt an essential service"
+  - Chris Perkins, Break the Chain (breakthechainbook.com); the fire, the response arithmetic (5 + 2 + 4 hours against 15 minutes), the golden path, the chief resilience officer and Trust and Access Office, and the dedication
+  - Kinetic Trust Protocol, Ambient Breach (kinetic-trust-protocol.net/research/ambient-breach); ρ = Z / μ, reserve threshold θ = 1/K
+  - Kinetic Trust Protocol, Trust Score E_trust = E_base × (1 − R); tier thresholds 72 / 58 / 22; review sampling 0.1% / 1% / 10%; per-action proofs bound to the action hash, single use, at most ten seconds; unobservable stress counts as 1
+  - Kinetic Trust Protocol, Blue Zones (kinetic-trust-protocol.net/specs/blue-zones)
+  - ODAM ecosystem (odam.community/reference/ecosystem); Declared, Observed, Join; "comparison grants no authority"
+  - Earlier essays quoted or linked: Time to Good Decision, Days at Risk, Blue Zones (Medium); The Short Lease (September 2026), The Meter Is Not a Bound (October 2026), Machine Gods (October 2026), Self-Destructing Agents (November 2026)
+
+notes: >
+  Text is the shipped copy (physics-of-intelligence
+  writing/PUBLISHED/dg-trusted-advisor-FINAL-20261202.md), which was
+  diffed word by word against the live LinkedIn page on 2026-12-02:
+  identical to the draft except his two at-ship edits ("a pre-authorized
+  workflow:" and "None of this is a forecast."); all body links present.
+  Archived late, on 2026-12-14, when the gap was found. The cover is his
+  original photo, confirmed by eye against the live page and resized to
+  the published 1279 × 720; the file carries no location metadata. The
+  ODAM figure sits where the page places it, with the page's caption; the
+  archived file is the 2500 px master.
+
+license: CC-BY-4.0
