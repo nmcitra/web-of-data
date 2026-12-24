@@ -232,7 +232,7 @@ Same substance. Opposite failures. Not enough arriving, or too much arriving too
 
 ---
 
-Millicent Rogers wrote a letter to her youngest son on January the first, 1953, a few weeks before she died. It's printed on a card now and mounted at reading height, a case over from the water show, and I stood there longer than I meant to.
+Millicent Rogers wrote a letter to her youngest son shortly before she died, on January the first, 1953. It's printed on a card now and mounted at reading height, a case over from the water show, and I stood there longer than I meant to.
 
 > Did I ever tell you about the feeling I had a little while ago? Suddenly passing Taos Mountain I felt that I was part of the Earth, so that I felt the Sun on my Surface and the rain. I felt the Stars and the growth of the Moon, under me, rivers ran.
 
@@ -399,7 +399,7 @@ Chris
 
 ![A purple crisis phone station marked 988 at the bridge railing, behind a tall chain-link fence, with the gorge beyond](images/figure-04.jpg)
 
-*From the truck, driving. Photo by Nayomi Valdez on August 1st, 2026.*
+*From the truck, driving. Photo by Nayomi Valdez on August 2nd, 2026.*
 
 NM Crisis & Access Line: 1–855–662–7474 (24/7) or 988.
 
