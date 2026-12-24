@@ -1,9 +1,10 @@
 # Index
 
-Newest first. 146 essays placed; the catalogue in `articles.ts` is the target set.
+Newest first. 147 essays placed; the catalogue in `articles.ts` is the target set.
 
 | date | essay | first published |
 |---|---|---|
+| 2026-12-24 | [To Be Kept With the Storytellers](essays/2026-12-24-to-be-kept-with-the-storytellers/) — *On the stories that don't make the crossing* | [Medium](https://chrisperkins505.medium.com/to-be-kept-with-the-storytellers-256e19129d35?source=friends_link&sk=43794f73690cce4c4ed9f99afc0d4f28) |
 | 2026-12-23 | [Same Water](essays/2026-12-23-same-water/) — *On presence, and the speed it moves at* | [Medium](https://chrisperkins505.medium.com/same-water-9ae88204225c?source=friends_link&sk=99e0695e433a69b0028498b106e2e41d) |
 | 2026-12-11 | [The Self Has Two Clocks](essays/2026-12-11-the-self-has-two-clocks/) — *On rupture, repair, and the two speeds of a self* | [Medium](https://chrisperkins505.medium.com/the-self-has-two-clocks-4fbf3fe853ee?source=friends_link&sk=f96ce77e1b85805a11e20b21be31dc03) |
 | 2026-12-02 | [Trusted Advisor](essays/2026-12-02-trusted-advisor/) — *On the FBI's Countershift, and where it stops too soon* | [Linkedin](https://www.linkedin.com/pulse/trusted-advisor-chris-perkins-iienc) |
