@@ -3,7 +3,7 @@ On the five things the Enlightenment saw by borrowed light
 
 A woman walks into a government office holding her children's birth certificates and a letter that says she owes money she doesn't owe. It was August, school started that week. First day of eighth grade.
 
-The system that sent the letter has no face, no phone number, no office she can visit. She will spend her morning in a waiting area, holding a number, waiting for someone to tell her what happened. The person who designed the system that sent the letter is in a office building two time zones away, looking at a dashboard that says the error rate is acceptable.
+The system that sent the letter has no face, no phone number, no office she can visit. She will spend her morning in a waiting area, holding a number, waiting for someone to tell her what happened. The person who designed the system that sent the letter is in an office building two time zones away, looking at a dashboard that says the error rate is acceptable.
 
 She is outside the buffer. He is inside it.
 
