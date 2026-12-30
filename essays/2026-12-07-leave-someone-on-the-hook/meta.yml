@@ -1,0 +1,43 @@
+title: Leave Someone on the Hook
+subtitle: On the person an autonomous system still needs
+author: Chris Perkins
+orcid: 0009-0003-5479-4248
+series: Digital Gravity
+
+date_published: 2026-12-07
+date_canonical: 2026-12-29
+
+platforms:
+  - name: linkedin
+    url: https://www.linkedin.com/pulse/leave-someone-hook-chris-perkins-zbjle
+
+cover:
+  file: images/cover.jpg
+  caption: "Sign in Washington DC. Photo by me on April 7th, 2026."
+  credit: Photo by Chris Perkins, Washington DC, April 7, 2026.
+  description: "A weathered street post on a concrete base, with a paper sign taped to it: Danger. Taking action is a risk. Not taking action is a bigger risk."
+
+figures:
+  - file: images/figure-01.png
+    caption: "Routine decisions, earned judgment, exceptional decisions, effective oversight."
+    credit: Diagram made for the essay.
+
+tags: [Agentic AI, Accountability, AI Governance, Human Oversight, Kinetic Trust Protocol]
+
+sources:
+  - "@joshcons0 on X, a seventeen-step playbook for finding AI opportunities in a $350 million distributor (x.com/joshcons0/status/2128652575113134575)"
+  - Matt Liston, "Banal Autonomy" (x.com/no__________end/status/2127849555224043641)
+  - Madeleine Clare Elish, the moral crumple zone
+  - Robin Martherus, Tamed Autonomy (tamedautonomy.ai)
+  - Isabelle C. Hau, on relational intelligence, Stanford Social Innovation Review
+  - Kinetic Trust Protocol, on irrecoverable exposure, the External Root and vetoes
+  - "Earlier essays linked: The Human in the Loop Is There to Take the Blame, The Short Lease (LinkedIn); Meat Proxy, Web of Data, A Job Was a Standing Machine (Medium)"
+
+notes: >
+  Text compared word for word with the live LinkedIn page on 2026-12-29:
+  identical, with all eight body links, the three pull quotes and the
+  figure present. Archived late, when the gap was found. The cover is the
+  original photo, uncropped, with its metadata removed; LinkedIn shows a
+  crop.
+
+license: CC-BY-4.0
