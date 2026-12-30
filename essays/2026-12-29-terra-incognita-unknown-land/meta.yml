@@ -1,0 +1,36 @@
+title: Terra Incognita, Unknown Land
+subtitle: On the islands your systems believe in
+author: Chris Perkins
+orcid: 0009-0003-5479-4248
+series: Digital Gravity
+
+date_published: 2026-12-29
+date_canonical: 2026-12-29
+
+platforms:
+  - name: linkedin
+    url: https://www.linkedin.com/pulse/terra-incognita-unknown-land-chris-perkins-f7h7c
+
+cover:
+  file: images/cover.jpg
+  caption: "A world drawn while its edges were still guesswork. Hendrik Hondius II, 1630. State Library of New South Wales, via Wikimedia Commons. Public domain."
+  credit: Hendrik Hondius II, Nova totius Terrarum Orbis geographica ac hydrographica tabula, 1630. State Library of New South Wales, via Wikimedia Commons. Public domain; not covered by the CC BY license on the text.
+  description: A double-hemisphere world map from 1630 with ornamented borders and portraits in the corners. California is drawn as an island.
+
+tags: [Agentic AI, Asset Inventory, Cartography, Authorization, Kinetic Trust Protocol]
+
+sources:
+  - Naval History and Heritage Command, "Honda (Pedernales) Point, California, Disaster, 8 September 1923"; seven destroyers, twenty-three sailors, "navigational complacency"
+  - The Atavist Magazine, "Dead Reckoning" (2023); the Stoddert, the Paul Hamilton and the Thompson
+  - M. Seton, S. Williams, S. Zahirovic and S. Micklethwaite, "Obituary: Sandy Island (1876-2012)," Eos 94(15), 9 April 2013, doi 10.1002/2013EO150001; the 1876 report, the 1908 Admiralty chart, the 1974 and 1985 removals, the land mask and the missing sea surface temperatures
+  - Oxford English Dictionary's 1613 citation for "dead reckoning," as quoted secondhand; World Wide Words on the "deduced reckoning" story
+  - Kinetic Trust Protocol v3.0.0, KTP-Core (the Zeroth Law; Trust Score E_trust = E_base × (1 − R); proof lifetime; multi-dimensional scoring) and KTP-Enforce (current grants)
+  - "Earlier essays linked: Mapping the Cyber Terrain, The Cost of Free Maps (Medium)"
+
+notes: >
+  Text is the shipped copy, compared word for word with the live LinkedIn
+  page on 2026-12-29: identical, with all ten body links, both quote blocks
+  and every heading present. The cover is the full map; LinkedIn shows a
+  1280 × 720 crop of it.
+
+license: CC-BY-4.0
