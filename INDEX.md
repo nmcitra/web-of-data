@@ -1,9 +1,10 @@
 # Index
 
-Newest first. 149 essays placed; the catalogue in `articles.ts` is the target set.
+Newest first. 150 essays placed; the catalogue in `articles.ts` is the target set.
 
 | date | essay | first published |
 |---|---|---|
+| 2027-01-01 | [The Word for Now](essays/2027-01-01-the-word-for-now/) — *On keeping something old close to now* | [Medium](https://chrisperkins505.medium.com/the-word-for-now-a93236b0ab86?source=friends_link&sk=5546617ec7e74e6717ca7da9203c3c8d) |
 | 2026-12-29 | [Terra Incognita, Unknown Land](essays/2026-12-29-terra-incognita-unknown-land/) — *On the islands your systems believe in* | [Linkedin](https://www.linkedin.com/pulse/terra-incognita-unknown-land-chris-perkins-f7h7c) |
 | 2026-12-24 | [To Be Kept With the Storytellers](essays/2026-12-24-to-be-kept-with-the-storytellers/) — *On the stories that don't make the crossing* | [Medium](https://chrisperkins505.medium.com/to-be-kept-with-the-storytellers-256e19129d35?source=friends_link&sk=43794f73690cce4c4ed9f99afc0d4f28) |
 | 2026-12-23 | [Same Water](essays/2026-12-23-same-water/) — *On presence, and the speed it moves at* | [Medium](https://chrisperkins505.medium.com/same-water-9ae88204225c?source=friends_link&sk=99e0695e433a69b0028498b106e2e41d) |
