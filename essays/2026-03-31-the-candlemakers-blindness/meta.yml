@@ -5,6 +5,8 @@ orcid: 0009-0003-5479-4248
 
 date_published: 2026-03-31
 date_canonical: 2026-09-17
+date_revised: 2026-12-31
+date_edited: 2026-12-31
 
 platforms:
   - name: kinetic-trust-protocol.net
@@ -15,5 +17,12 @@ platforms:
 cover:
   file: images/cover.jpg
   credit: Bee boxes on pallets. Along the Rio Gran
+
+notes: >
+  Corrected 2026-12-31: Phillis Wheatley "wrote a poem" that "a panel of
+  eighteen men had to convene to verify" now says eighteen men signed their
+  names to her poems. The attestation covers the poems, and a single convened
+  panel is a modern reconstruction. The Medium page may still carry the
+  original.
 
 license: CC-BY-4.0
